@@ -9,4 +9,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python football_test5.py
+      - run: python football_test6.py
